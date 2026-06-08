@@ -47,24 +47,34 @@ document.getElementById("form-pago").addEventListener("submit", async function (
                 `• ${producto.titulo} x${item.cantidad} - $${subtotal.toLocaleString("es-AR")}\n`;
         });
 
+        // 🔥 NÚMERO DE PEDIDO PROFESIONAL
+        
+        let contador = localStorage.getItem("pedido") || 0;
+        contador++;
+        localStorage.setItem("pedido", contador);
+
+        const numeroPedido = "PED-" + String(contador).padStart(4, "0");
+
         // reemplazar por el número real de la rotisería
         const numeroRotiseria = "5493516298300";
 
         const mensaje =
-`🍕 NUEVO PEDIDO - ROTISERÍA LA COLONIA
+`*NUEVO PEDIDO - ROTISERÍA LA COLONIA*
 
-👥 Cliente: ${nombre}
-📱 Teléfono: ${telefono}
-📍 Dirección: ${direccion}
+*PEDIDO N°:* ${numeroPedido}
 
-🛒 PRODUCTOS:
+ *Cliente:* ${nombre}
+ *Teléfono:* ${telefono}
+ *Dirección:* ${direccion}
+
+ *PRODUCTOS:*
 ${productosTexto}
 
-💰 TOTAL: $${total.toLocaleString("es-AR")}
+ *Total:* $${total.toLocaleString("es-AR")}
 
-💳 Forma de pago: ${formaPago}
+ *Forma de pago:* ${formaPago}
 
-📝 Observaciones:
+ *Observaciones:*
 ${observaciones || "Sin observaciones"}`;
 
         const url = `https://wa.me/${numeroRotiseria}?text=${encodeURIComponent(mensaje)}`;

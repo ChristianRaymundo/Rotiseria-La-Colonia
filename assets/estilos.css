@@ -397,7 +397,8 @@ body {
 .modal-contenido {
     background: #fff;
     padding: 30px 25px;
-    width: 350px;
+    width: 450px;
+    max-width: 90%;
     border-radius: 16px;
     box-shadow: 0 6px 20px rgba(0,0,0,0.3);
     text-align: center;
@@ -412,6 +413,33 @@ body {
     margin-bottom: 20px;
     color: #b34700;
     font-size: 22px;
+}
+
+/* Campos del formulario */
+.modal-contenido input[type="text"],
+.modal-contenido input[type="tel"],
+.modal-contenido textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+.modal-contenido textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Etiquetas de los campos */
+.modal-contenido label[for] {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    color: #444;
+    margin-top: 10px;
 }
 
 .modal-contenido form label {
