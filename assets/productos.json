@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "categoria": "Empanadas",
+        "titulo": "Empanada Árabe",
+        "descripcion": "Carne, cebolla y tomate con especias, en masa fina y sabor casero.",
+        "precio": 8000,
+        "detallePrecio": "Precio por docena",
+        "imagen": "assets/imagenes/empanadas-arabes.png"
+    },
+    {
+        "id": 2,
+        "categoria": "Empanadas",
+        "titulo": "Empanada Criolla",
+        "descripcion": "Clásica argentina con carne, cebolla, pimiento y huevo duro.",
+        "precio": 8000,
+        "detallePrecio": "Precio por docena",
+        "imagen": "assets/imagenes/empanadas-criollas.png"
+    },
+    {
+        "id": 3,
+        "categoria": "Empanadas",
+        "titulo": "Empanada de Jamón y Queso",
+        "descripcion": "Jamón cocido y queso fundido, sabor suave y clásico.",
+        "precio": 8000,
+        "detallePrecio": "Precio por docena",
+        "imagen": "assets/imagenes/empanadas-jamonyqueso.png"
+    },
+    {
+        "id": 4,
+        "categoria": "Pizzas",
+        "titulo": "Pizza Muzarella",
+        "descripcion": "Clásica pizza con salsa de tomate, abundante queso y orégano.",
+        "precio": 6000,
+        "imagen": "assets/imagenes/pizza-muzza.png"
+    },
+    {
+        "id": 5,
+        "categoria": "Pizzas",
+        "titulo": "Pizza con Huevo",
+        "descripcion": "Base de muzzarella clásica con huevo rallado por encima, suave y sabrosa.",
+        "precio": 6500,
+        "imagen": "assets/imagenes/pizza-huevo.png"
+    },
+    {
+        "id": 6,
+        "categoria": "Pizzas",
+        "titulo": "Pizza con Salame",
+        "descripcion": "Pizza clásica con salsa de tomate, muzzarella y finas rodajas de salame.",
+        "precio": 7000,
+        "imagen": "assets/imagenes/pizza-salame.png"
+    },
+    {
+        "id": 7,
+        "categoria": "Pizzas",
+        "titulo": "Pizza con Papas y Cheddar",
+        "descripcion": "Muzzarella sobre salsa de tomate, cubierta con papas fritas y un toque de cheddar.",
+        "precio": 10000,
+        "imagen": "assets/imagenes/pizza-papas-cheddar.png"
+    },
+    {
+        "id": 8,
+        "categoria": "Papas",
+        "titulo": "Porción de Papas",
+        "descripcion": "Papas fritas doradas y crujientes, recién hechas.",
+        "precio": 3000,
+        "imagen": "assets/imagenes/papas.png"
+    },
+    {
+        "id": 9,
+        "categoria": "Papas",
+        "titulo": "Porción de Papas con Huevo",
+        "descripcion": "Papas fritas mezcladas con huevo revuelto, una combinación clásica y deliciosa.",
+        "precio": 5000,
+        "imagen": "assets/imagenes/papas-huevo.png"
+    },
+    {
+        "id": 10,
+        "categoria": "Papas",
+        "titulo": "Porción de Papas con Cheddar",
+        "descripcion": "Papas cubiertas con queso cheddar fundido, irresistibles.",
+        "precio": 6000,
+        "imagen": "assets/imagenes/papas-cheddar.png"
+    },
+    {
+        "id": 11,
+        "categoria": "Papas",
+        "titulo": "Salchipapa",
+        "descripcion": "Porción de papas fritas con salchichas, sabor clásico y casero.",
+        "precio": 4000,
+        "imagen": "assets/imagenes/salchipapa.png"
+    }
+]
